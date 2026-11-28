@@ -1,0 +1,12 @@
+/* Error Page */
+body {
+    background-color: rgba(220, 255, 225, 0.2);
+    margin: 0px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: 'Akaya Telivigala', cursive;
+    font-size: 28px;
+}
